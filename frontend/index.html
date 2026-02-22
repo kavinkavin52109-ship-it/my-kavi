@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h2>Employee App</h2>
+<button onclick="load()">Get Employees</button>
+
+<script>
+function load() {
+ fetch("http://backend-service:8080/employees")
+ .then(res => res.json())
+ .then(data => alert(data));
+}
+</script>
+</body>
+</html>
